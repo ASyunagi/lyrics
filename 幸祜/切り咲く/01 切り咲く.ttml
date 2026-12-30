@@ -4,28 +4,28 @@
       <ttm:agent type="person" xml:id="v1"/>
       <amll:meta key="ttmlAuthorGithub" value="174598250"/>
       <amll:meta key="ttmlAuthorGithubLogin" value="ASyunagi"/>
-      <amll:meta key="musicName" value="切り咲く"/>
       <amll:meta key="musicName" value="Slashing Bloom"/>
       <amll:meta key="musicName" value="slash and bloom"/>
+      <amll:meta key="musicName" value="切り咲く"/>
       <amll:meta key="musicName" value="破茧之华"/>
-      <amll:meta key="artists" value="幸祜"/>
       <amll:meta key="artists" value="KOKO"/>
-      <amll:meta key="artists" value="鸣潮先约电台"/>
       <amll:meta key="artists" value="Wuthering Waves"/>
+      <amll:meta key="artists" value="幸祜"/>
       <amll:meta key="artists" value="鳴潮"/>
       <amll:meta key="artists" value="鳴潮先約電台"/>
-      <amll:meta key="album" value="破茧之华"/>
-      <amll:meta key="album" value="切り咲く"/>
-      <amll:meta key="album" value="切り咲く - Single"/>
+      <amll:meta key="artists" value="鸣潮先约电台"/>
+      <amll:meta key="album" value="Facets"/>
       <amll:meta key="album" value="Slashing Bloom"/>
       <amll:meta key="album" value="Slashing Bloom - Single"/>
-      <amll:meta key="album" value="Facets"/>
+      <amll:meta key="album" value="切り咲く"/>
+      <amll:meta key="album" value="切り咲く - Single"/>
+      <amll:meta key="album" value="破茧之华"/>
       <amll:meta key="ncmMusicId" value="3325283617"/>
       <amll:meta key="ncmMusicId" value="3455643669"/>
-      <amll:meta key="qqMusicId" value="622533722"/>
       <amll:meta key="qqMusicId" value="0028CR6M0823B2"/>
-      <amll:meta key="qqMusicId" value="741070419"/>
       <amll:meta key="qqMusicId" value="002UwegJ01FZ6r"/>
+      <amll:meta key="qqMusicId" value="622533722"/>
+      <amll:meta key="qqMusicId" value="741070419"/>
       <amll:meta key="spotifyId" value="249uuWszqdIbvczvbuglWq"/>
       <amll:meta key="spotifyId" value="3gDMQgEhAZczytLLocCngl"/>
       <amll:meta key="appleMusicId" value="1857604519"/>
